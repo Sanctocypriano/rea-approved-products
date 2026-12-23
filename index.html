@@ -6,6 +6,7 @@
 <title>Approved Products Register · Rural Electrification Agency (REA)</title>
 <meta name="description" content="Product brands tested and approved by the REA Technical Services Directorate for 2025-2026 capital projects: solar mini-grids, solar home systems, batteries, PV modules, smart meters, solar street lights and transformers.">
 <meta name="theme-color" content="#006438">
+<link rel="icon" href="assets/rea-logo.png">
 <meta name="robots" content="noindex,nofollow">
 <meta property="og:title" content="REA Approved Products Register">
 <meta property="og:description" content="Search every product tested and approved for REA capital projects.">
@@ -18,10 +19,11 @@ a{color:var(--g)}
 .container{max-width:1200px;margin:0 auto;padding:0 20px}
 /* nav */
 .nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
-.nav .container{display:flex;align-items:center;gap:20px;height:64px}
+.nav .container{display:flex;align-items:center;gap:20px;height:70px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;letter-spacing:-.01em}
 .mark{width:38px;height:38px;border-radius:10px;background:var(--g);display:grid;place-items:center;color:#fff;font-size:13px;font-weight:800;letter-spacing:.04em;position:relative;overflow:hidden}
 .mark:after{content:"";position:absolute;width:18px;height:18px;border-radius:50%;background:var(--sun);right:-6px;top:-6px}
+.rea-logo{height:52px;width:auto;display:block}.brand .sep{width:1px;height:30px;background:var(--line)}
 .brand small{display:block;font-weight:500;color:var(--muted);font-size:12px;letter-spacing:0}
 .nav nav{margin-left:auto;display:flex;gap:22px}
 .nav nav a{color:var(--ink);text-decoration:none;font-size:14.5px}
@@ -49,8 +51,8 @@ a{color:var(--g)}
 .float{position:absolute;background:#fff;color:var(--ink);border-radius:14px;padding:10px 14px;box-shadow:0 20px 40px -18px rgba(0,0,0,.45);font-size:13px;display:flex;gap:10px;align-items:center}
 .float b{display:block;font-size:14px}
 .float .ok{width:30px;height:30px;border-radius:9px;background:var(--soft);color:var(--g);display:grid;place-items:center}
-.f1{left:-6%;bottom:16%;animation:bob 5s ease-in-out infinite}
-.f2{right:-2%;top:12%;animation:bob 6s ease-in-out infinite reverse}
+.f1{left:-4%;bottom:-2%;animation:bob 5s ease-in-out infinite}
+.f2{left:-2%;top:4%;animation:bob 6s ease-in-out infinite reverse}
 @keyframes bob{50%{transform:translateY(-8px)}}
 /* sections */
 section{padding:72px 0}
@@ -98,7 +100,7 @@ footer a{color:#fff}
 <div class="demo-bar">Demo proposed by <a href="https://cyprotecgreenenergy.com" target="_blank" rel="noopener"><img src="assets/cyprotec-icon.svg" alt="" width="16" height="16">Cyprotec Green Energy</a> · prototype, not an official REA website</div>
 <header class="nav">
   <div class="container">
-    <a class="brand" href="#top"><span class="mark">REA</span><span>Rural Electrification Agency<small>Approved Products Register</small></span></a>
+    <a class="brand" href="#top"><img src="assets/rea-emblem.png" alt="REA" class="rea-logo"><span>Rural Electrification Agency<small>Approved Products Register</small></span></a>
     <nav aria-label="Main">
       <a href="#categories">Categories</a>
       <a href="#register">Register</a>
@@ -126,28 +128,66 @@ footer a{color:#fff}
         </div>
       </div>
       <div class="art" aria-hidden="true">
-        <svg viewBox="0 0 400 400">
+        <svg viewBox="0 0 420 420">
           <defs>
             <radialGradient id="sunG"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#f5a623"/></radialGradient>
-            <linearGradient id="hill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+            <linearGradient id="hill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
             <linearGradient id="pv" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0b2a6b"/></linearGradient>
+            <linearGradient id="inv" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe8e3"/></linearGradient>
+            <linearGradient id="bat" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2b3a33"/><stop offset="1" stop-color="#16201b"/></linearGradient>
           </defs>
-          <circle cx="300" cy="90" r="46" fill="url(#sunG)"/>
+          <!-- sun -->
+          <circle cx="330" cy="70" r="40" fill="url(#sunG)"/>
           <g stroke="#ffd27a" stroke-width="4" stroke-linecap="round" opacity=".8">
-            <path d="M300 20v14M300 146v14M230 90h14M356 90h14M250 40l10 10M340 130l10 10M350 40l-10 10M260 130l-10 10"/>
+            <path d="M330 8v12M330 120v12M268 70h12M380 70h12M286 26l8 8M366 106l8 8M374 26l-8 8M294 106l-8 8"/>
           </g>
-          <path d="M-20 330 Q120 290 200 315 T420 300 V400 H-20Z" fill="url(#hill)"/>
-          <g transform="translate(40 190) skewX(-18)">
-            <rect width="230" height="120" rx="6" fill="url(#pv)" stroke="#cfe3ff" stroke-width="3"/>
-            <g stroke="#9cc3ff" stroke-width="1.5" opacity=".7">
-              <path d="M57.5 0v120M115 0v120M172.5 0v120M0 40h230M0 80h230"/>
+          <!-- ground -->
+          <path d="M-20 352 Q120 322 210 340 T440 330 V420 H-20Z" fill="url(#hill)"/>
+          <!-- PV array -->
+          <g transform="translate(40 92) skewX(-18)">
+            <rect width="190" height="100" rx="6" fill="url(#pv)" stroke="#cfe3ff" stroke-width="3"/>
+            <g stroke="#9cc3ff" stroke-width="1.5" opacity=".7"><path d="M47.5 0v100M95 0v100M142.5 0v100M0 33h190M0 66h190"/></g>
+          </g>
+          <path d="M92 192v40M168 192v40" stroke="#cfd8d3" stroke-width="6"/>
+          <!-- DC/AC cables -->
+          <g fill="none" stroke="#9be7b9" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 7" opacity=".9">
+            <path d="M130 196 V236 H150 V250"><animate attributeName="stroke-dashoffset" from="26" to="0" dur="1.2s" repeatCount="indefinite"/></path>
+            <path d="M118 318 H104 V326"><animate attributeName="stroke-dashoffset" from="26" to="0" dur="1.2s" repeatCount="indefinite"/></path>
+            <path d="M200 290 H292 V246"><animate attributeName="stroke-dashoffset" from="26" to="0" dur="1.2s" repeatCount="indefinite"/></path>
+          </g>
+          <!-- hybrid inverter -->
+          <g transform="translate(118 250)">
+            <rect width="82" height="96" rx="10" fill="url(#inv)" stroke="#b7c7bf" stroke-width="2"/>
+            <rect x="12" y="12" width="58" height="26" rx="4" fill="#0f2a1e"/>
+            <path d="M18 30l7-8 6 5 8-10 6 6 8-7" fill="none" stroke="#9be7b9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="22" cy="52" r="4" fill="#22c55e"/><circle cx="36" cy="52" r="4" fill="#f5a623"/><circle cx="50" cy="52" r="4" fill="#cbd5d0"/>
+            <path d="M14 66h54M14 74h54M14 82h40" stroke="#c9d6cf" stroke-width="3" stroke-linecap="round"/>
+            <text x="41" y="-6" text-anchor="middle" font-size="11" font-family="system-ui,Arial" font-weight="700" fill="#e7efe9">HYBRID INVERTER</text>
+          </g>
+          <!-- two batteries -->
+          <g transform="translate(28 300)">
+            <g>
+              <rect width="74" height="50" rx="8" fill="url(#bat)" stroke="#5c6f65" stroke-width="2"/>
+              <rect x="14" y="-6" width="12" height="7" rx="2" fill="#5c6f65"/><rect x="48" y="-6" width="12" height="7" rx="2" fill="#5c6f65"/>
+              <rect x="10" y="20" width="54" height="12" rx="3" fill="#0b1510"/>
+              <rect x="12" y="22" width="40" height="8" rx="2" fill="#22c55e"><animate attributeName="width" values="10;50;10" dur="4s" repeatCount="indefinite"/></rect>
+              <path d="M36 8l-5 8h7l-5 8" fill="none" stroke="#ffd27a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 -2) scale(.9)"/>
             </g>
+            <g transform="translate(0 -62)">
+              <rect width="74" height="50" rx="8" fill="url(#bat)" stroke="#5c6f65" stroke-width="2"/>
+              <rect x="14" y="-6" width="12" height="7" rx="2" fill="#5c6f65"/><rect x="48" y="-6" width="12" height="7" rx="2" fill="#5c6f65"/>
+              <rect x="10" y="20" width="54" height="12" rx="3" fill="#0b1510"/>
+              <rect x="12" y="22" width="44" height="8" rx="2" fill="#22c55e"><animate attributeName="width" values="20;50;20" dur="4s" begin="1s" repeatCount="indefinite"/></rect>
+            </g>
+            <text x="37" y="66" text-anchor="middle" font-size="11" font-family="system-ui,Arial" font-weight="700" fill="#e7efe9">LiFePO4</text>
           </g>
-          <path d="M120 310v40M200 310v40" stroke="#cfd8d3" stroke-width="6"/>
-          <g transform="translate(300 200)">
-            <path d="M10 150V20q0-14 14-14h30" fill="none" stroke="#e7efe9" stroke-width="6" stroke-linecap="round"/>
-            <rect x="44" y="0" width="44" height="14" rx="4" fill="#e7efe9"/>
-            <path d="M50 16 L40 60 L92 60 L82 16Z" fill="#ffd27a" opacity=".35"/>
+          <path d="M102 276 H118" stroke="#9be7b9" stroke-width="3" stroke-dasharray="6 7"/>
+          <!-- street light -->
+          <g transform="translate(286 160)">
+            <path d="M6 200V20q0-14 14-14h30" fill="none" stroke="#e7efe9" stroke-width="6" stroke-linecap="round"/>
+            <rect x="40" y="-2" width="48" height="14" rx="4" fill="#e7efe9"/>
+            <path d="M46 14 L34 70 L96 70 L82 14Z" fill="#ffd27a" opacity=".35"/>
+            <rect x="-14" y="30" width="40" height="22" rx="3" fill="url(#pv)" stroke="#cfe3ff" stroke-width="2" transform="rotate(-15 6 41)"/>
           </g>
         </svg>
         <div class="float f1"><span class="ok">✓</span><span><b>QA test passed</b>Recorded by REA TSD</span></div>
@@ -217,7 +257,7 @@ footer a{color:#fff}
 
 <footer>
   <div class="container">
-    <div>© Rural Electrification Agency of Nigeria · Technical Services Directorate<br>Inclusion confirms a passed REA QA test; it is not a procurement endorsement.</div>
+    <div><img src="assets/rea-logo.png" alt="REA" style="height:54px;background:#fff;border-radius:10px;padding:6px 10px;margin-bottom:10px;display:block">© Rural Electrification Agency of Nigeria · Technical Services Directorate<br>Inclusion confirms a passed REA QA test; it is not a procurement endorsement.</div>
     <div>Prototype for proposal · data as at <span id="asat">–</span> · <a href="integration.html">Integration guide</a><br>
       <span class="credit"><img src="assets/cyprotec-logo-horizontal-white.svg" alt="Cyprotec Green Energy" height="26"> Designed &amp; proposed by Cyprotec Green Energy · <a href="mailto:info@cyprotecgreenenergy.com">info@cyprotecgreenenergy.com</a></span></div>
   </div>
