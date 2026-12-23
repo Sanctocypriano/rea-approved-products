@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REA Approved Products Register (embed)</title>
+<style>html,body{margin:0;background:transparent}body{padding:0}</style>
+</head>
+<body>
+<!-- iframe-friendly version: just the register, no page chrome.
+     Query options: ?category=streetlight  ?compact=true  ?live=<published CSV URL> -->
+<rea-product-register id="reg" data-src="data/products.json"></rea-product-register>
+<script>
+  const q = new URLSearchParams(location.search), el = document.getElementById('reg');
+  if (q.get('category')) el.dataset.category = q.get('category');
+  if (q.get('compact')) el.dataset.compact = q.get('compact');
+  if (q.get('live')) el.dataset.liveSrc = q.get('live');
+  // tell the parent page our height so the iframe never shows a scrollbar
+  new ResizeObserver(() => parent.postMessage({ reaRegisterHeight: document.documentElement.scrollHeight }, '*')).observe(document.body);
+</script>
+<script src="rea-register.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="43.1 19.1 374.8 359.8" width="375" height="360">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4ec5c"/><stop offset="1" stop-color="#9cd629"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a6fe0"/><stop offset="1" stop-color="#173c9a"/></linearGradient>
+  <linearGradient id="swoosh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e8548"/><stop offset=".55" stop-color="#16492e"/><stop offset="1" stop-color="#1e8548"/></linearGradient>
+  <clipPath id="disc"><circle cx="212" cy="196" r="138"/></clipPath>
+</defs>
+<path d="M112,74 C 30,140 36,312 158,352 C 250,384 342,352 404,286 C 336,334 246,352 168,330 C 80,302 56,186 112,74 Z" fill="url(#swoosh)"/>
+<circle cx="212" cy="196" r="138" fill="url(#sky)" stroke="#ffffff" stroke-width="10"/>
+<g clip-path="url(#disc)">
+<circle cx="300" cy="104" r="30" fill="#ffffff" opacity=".28"/>
+<path d="M60,262 C 140,206 236,228 360,186 L360,350 L60,350 Z" fill="#5fae2e"/>
+<path d="M60,304 C 160,258 262,298 360,256 L360,350 L60,350 Z" fill="#1e8548"/>
+</g>
+<path d="M123.5,126.0 L128.5,126.0 L131.5,300.0 L120.5,300.0 Z" fill="#ffffff" stroke="#14275a" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="122.5" y="119.0" width="9" height="6" rx="2" fill="#ffffff" stroke="#14275a" stroke-width="1.6"/>
+<path d="M0,0 C 5.9,-7.9 6.6,-36.3 1.3,-66.0 C -2.6,-39.6 -4.0,-13.2 0,0 Z" transform="translate(126.0,122.0) rotate(-12.0)" fill="#ffffff" stroke="#14275a" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M0,0 C 5.9,-7.9 6.6,-36.3 1.3,-66.0 C -2.6,-39.6 -4.0,-13.2 0,0 Z" transform="translate(126.0,122.0) rotate(108.0)" fill="#ffffff" stroke="#14275a" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M0,0 C 5.9,-7.9 6.6,-36.3 1.3,-66.0 C -2.6,-39.6 -4.0,-13.2 0,0 Z" transform="translate(126.0,122.0) rotate(228.0)" fill="#ffffff" stroke="#14275a" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="126.0" cy="122.0" r="4" fill="#9cd629" stroke="#14275a" stroke-width="1.6"/>
+<path d="M238,250 L246,250 L252,330 L232,330 Z" fill="#14275a"/>
+<path d="M243,262 L282,232 L286,238 L248,272 Z" fill="#14275a"/>
+<path d="M168,168 L296,138 L318,236 L186,272 Z" fill="url(#panel)" stroke="#14275a" stroke-width="5" stroke-linejoin="round"/>
+<path d="M200.0,160.5 L219.0,263.0 M232.0,153.0 L252.0,254.0 M264.0,145.5 L285.0,245.0 M174.0,202.7 L303.3,170.7 M180.0,237.3 L310.7,203.3" stroke="#dfe9ff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<path d="M182.2,169.6 L221.8,160.4 L183.9,225.2 Z" fill="#ffffff" opacity=".16"/>
+<path d="M336.6,70.0 L339.4,70.0 L341.2,150.0 L334.8,150.0 Z" fill="#ffffff" stroke="#14275a" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="334.5" y="63.0" width="9" height="6" rx="2" fill="#ffffff" stroke="#14275a" stroke-width="1.4"/>
+<path d="M0,0 C 3.1,-4.1 3.4,-18.7 0.7,-34.0 C -1.4,-20.4 -2.0,-6.8 0,0 Z" transform="translate(338.0,66.0) rotate(20.0)" fill="#ffffff" stroke="#14275a" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M0,0 C 3.1,-4.1 3.4,-18.7 0.7,-34.0 C -1.4,-20.4 -2.0,-6.8 0,0 Z" transform="translate(338.0,66.0) rotate(140.0)" fill="#ffffff" stroke="#14275a" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M0,0 C 3.1,-4.1 3.4,-18.7 0.7,-34.0 C -1.4,-20.4 -2.0,-6.8 0,0 Z" transform="translate(338.0,66.0) rotate(260.0)" fill="#ffffff" stroke="#14275a" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="338.0" cy="66.0" r="4" fill="#9cd629" stroke="#14275a" stroke-width="1.4"/>
+<path d="M332,318 C 346,276 352,240 368,206" stroke="#16492e" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M0,0 C 13,-11.0 10.4,-33.0 0,-44.0 C -10.4,-33.0 -13,-11.0 0,0 Z" transform="translate(341.0,286.0) rotate(28.0)" fill="#9cd629"/>
+<path d="M0,0 C 12,-10.0 9.6,-30.0 0,-40.0 C -9.6,-30.0 -12,-10.0 0,0 Z" transform="translate(350.0,258.0) rotate(-24.0)" fill="#1e8548"/>
+<path d="M0,0 C 11,-9.0 8.8,-27.0 0,-36.0 C -8.8,-27.0 -11,-9.0 0,0 Z" transform="translate(362.0,222.0) rotate(30.0)" fill="#9cd629"/>
+</svg>

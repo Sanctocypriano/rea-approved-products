@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integration guide · REA Approved Products Register</title>
+<style>
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#0f1f17;line-height:1.6;background:#f6f8f7}
+.c{max-width:880px;margin:0 auto;padding:40px 22px 80px}
+h1{font-size:32px;letter-spacing:-.02em;margin:0 0 6px}
+h2{margin:40px 0 10px;font-size:22px;color:#006438}
+h3{margin:22px 0 6px;font-size:16px}
+p.lead{color:#5b6b62;font-size:17px;margin-top:0}
+pre{background:#0b1a12;color:#d6f5e3;padding:16px 18px;border-radius:12px;overflow:auto;font-size:13.5px;line-height:1.5}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+p code,li code{background:#e6f2ec;padding:1px 6px;border-radius:6px;font-size:.92em}
+.card{background:#fff;border:1px solid #e3e9e5;border-radius:16px;padding:6px 22px 14px;margin:14px 0}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:#006438;background:#e6f2ec;border-radius:999px;padding:2px 10px;margin-left:6px;vertical-align:middle}
+ol li,ul li{margin:6px 0}
+a{color:#006438}
+.back{display:inline-block;margin-bottom:18px;text-decoration:none}
+</style>
+</head>
+<body><div class="c">
+<a class="back" href="index.html">← Back to the register</a>
+<p style="font-size:13px;color:#5b6b62;margin:0 0 14px">Prepared by <b>Cyprotec Green Energy</b> · info@cyprotecgreenenergy.com</p>
+<h1>Integration guide</h1>
+<p class="lead">How REA's web team adds the Approved Products Register to rea.gov.ng and connects it to the TSD test register so it updates automatically.</p>
+
+<h2>What's in the package</h2>
+<ul>
+  <li><code>rea-register.js</code>: the register as one self-contained web component, about 30 KB, with no frameworks, libraries or server code.</li>
+  <li><code>data/products.json</code>: the current register as a snapshot, already cleaned and standardised.</li>
+  <li><code>data/register.csv</code>: the same data in one standard table, ready to import as the TSD's master sheet.</li>
+  <li><code>index.html</code>: the full landing page. <code>embed.html</code>: the register on its own, for an iframe.</li>
+</ul>
+
+<h2>Step 1: Put it on the website (pick one)</h2>
+<div class="card">
+<h3>Option A: Native embed <span class="tag">Recommended</span></h3>
+<p>Upload <code>rea-register.js</code> and the <code>data/</code> folder to the site's static files. Then add these two lines to any page or template:</p>
+<pre><code>&lt;script src="/static/rea-register/rea-register.js" defer&gt;&lt;/script&gt;
+&lt;rea-product-register data-src="/static/rea-register/data/products.json"&gt;&lt;/rea-product-register&gt;</code></pre>
+<p>The component runs in its own Shadow DOM. The site's existing CSS (Bootstrap) can't break it, and it can't break the site.</p>
+</div>
+<div class="card">
+<h3>Option B: iframe <span class="tag">Zero code</span></h3>
+<pre><code>&lt;iframe id="rea-register" src="https://&lt;host&gt;/embed.html?category=streetlight"
+        style="width:100%;border:0;min-height:900px" title="REA Approved Products"&gt;&lt;/iframe&gt;
+&lt;script&gt;addEventListener('message',e=&gt;{if(e.data&amp;&amp;e.data.reaRegisterHeight)
+  document.getElementById('rea-register').style.height=e.data.reaRegisterHeight+'px'});&lt;/script&gt;</code></pre>
+</div>
+<div class="card">
+<h3>Option C: Standalone page</h3>
+<p>Publish <code>index.html</code> as it is, e.g. at <code>rea.gov.ng/approved-products</code> or <code>products.rea.gov.ng</code>, and link to it from the main menu.</p>
+</div>
+
+<h2>Step 2: Make it update automatically from the TSD register</h2>
+<ol>
+  <li>In Google Sheets, create a tab called <b>Register</b> and import <code>data/register.csv</code>. Every product is one row with the same columns. Set the date and number columns to <i>Plain text</i>.</li>
+  <li>TSD staff add one row each time a product is tested. Fill in <code>category</code> (smg, shs, battery, pv, meter, streetlight, transformer), the company, the product and the result. Rows with a result of "Pass" show as <b>Approved</b>, and so do rows with no result in brands-only categories. Anything else, such as "Need upgrade", shows as <b>Not approved</b>.</li>
+  <li>Go to <b>File → Share → Publish to web</b>, choose the <b>Register</b> tab and <b>CSV</b>, and copy the link.</li>
+  <li>Add the link to the embed:
+<pre><code>&lt;rea-product-register
+    data-live-src="https://docs.google.com/spreadsheets/d/e/&lt;PUBLISHED_ID&gt;/pub?gid=&lt;GID&gt;&amp;single=true&amp;output=csv"
+    data-src="/static/rea-register/data/products.json"
+    data-refresh="300"&gt;&lt;/rea-product-register&gt;</code></pre></li>
+</ol>
+<p>The page then reads the live register when it loads and again every 5 minutes. If Google can't be reached, it falls back to the snapshot automatically, so visitors never see an empty page. The badge in the header shows whether the data is <i>Live</i> or a <i>Published snapshot</i>.</p>
+
+<h2>Options</h2>
+<ul>
+  <li><code>data-category="transformer"</code>: opens on one category, useful for project-specific pages.</li>
+  <li><code>data-compact="true"</code>: hides the statistics header, for sidebars.</li>
+  <li><code>data-accent="#006438"</code>: brand colour.</li>
+  <li>Deep links: <code>/approved-products#cat=streetlight&amp;q=hydraxo</code>.</li>
+</ul>
+
+<h2>Security &amp; maintenance</h2>
+<ul>
+  <li>Read-only. There's no back end, database, login or API key to look after, and nothing to patch.</li>
+  <li>Only the published Register tab is exposed. Internal working tabs remain private.</li>
+  <li>Works in all current browsers and on phones, and is accessible: keyboard navigation, ARIA labels, print-friendly.</li>
+</ul>
+</div></body>
+</html>

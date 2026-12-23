@@ -1,0 +1,86 @@
+id,category,company,product,batch,testDate,result,status,standard,remarks,phone,email,testLocation,ratedPowerW,measuredVoltageV,measuredCurrentA,measuredPowerW,lumens,capacityKVA,primaryV,secondaryV,serialNo,impedancePct,calcCapacityKVA
+smg-001,smg,Maidavale,Maidavale SMG,2025 Test,,,Approved,,,0803 346 2053,,,,,,,,,,,,,
+smg-002,smg,Megarev Nig. Ltd,Megarev SMG,2025 Test,,,Approved,,,0809 547 6199,,,,,,,,,,,,,
+smg-003,smg,Bona Elect. Nig Ltd,Bona Solar Mini-Grid Solution,2025 Test,,,Approved,,,0810 144 4637,,,,,,,,,,,,,
+smg-004,smg,Bartum Energy,Bartum SMG,2025 Test,,,Approved,,,0706 152 4535,,,,,,,,,,,,,
+smg-005,smg,Ecotribe Limited,Ecotribe,2025 Test,,,Approved,,,0803 766 8875,,,,,,,,,,,,,
+smg-006,smg,Zinox Technologies,I Power SMG,2025 Test,,,Approved,,,0812 918 2727,bimbo@zinoxtechnologies.com,,,,,,,,,,,,
+smg-007,smg,Simba Group,"Luminous, K-Star, Genus Simba Solar SMG",2025 Test,,,Approved,,,0806 021 9722,,,,,,,,,,,,,
+smg-008,smg,Solartech Renewable Solutions Ltd,"Deye Batteries, Inverters and Longi Solar Panels",2025 Test,,,Approved,,,0902 020 2010,info@solartechng.com,,,,,,,,,,,,
+smg-009,smg,Yohako Solar Farm Ltd,Yohako SMG,2025 Test,,,Approved,,,0803 428 2573,,,,,,,,,,,,,
+smg-010,smg,Ubacle Group,Ubacle SMG,2025 Test,,,Approved,,,0803 999 9974,contact@ubaclegroup.com,,,,,,,,,,,,
+smg-011,smg,Lexiano Global International Limited,Lexiano Solar Panels,2025 Test,,,Approved,,,0703 592 2858,,,,,,,,,,,,,
+smg-012,smg,Triax Technologies Limited,Triax SMG,2025 Test,,,Approved,,,,,,,,,,,,,,,,
+smg-013,smg,Mega Ben & Eric Nig Ltd,AKT,2025 Test,,,Approved,,,0812 031 4937,info@akt.ng,,,,,,,,,,,,
+smg-014,smg,Richland International PTE Ltd,RICHLAND SOLAR,2025 Test,,,Approved,,,0703 588 3575,elkasima@gmail.com,,,,,,,,,,,,
+smg-015,smg,Lang and Grant,Air Conditioned Porta Cabine control room,2025 Test,,,Approved,,,0815 555 6000,info@langeandgrant.net,,,,,,,,,,,,
+smg-016,smg,Mega Ben & Eric Nig Ltd,"AKT Inverter, Lithium Batteries BESS",2026 QA Test,,,Approved,,,0812 031 4937,,,,,,,,,,,,,
+smg-017,smg,Mega Ben & Eric Nig Ltd,AKT Solar street light,2026 QA Test,,,Approved,,,0812 031 4937,,,,,,,,,,,,,
+smg-018,smg,Transsion Holding Co. Limited,"Itel Energy: Inverter, Lithium Batteries BESS",2026 QA Test,,,Approved,,,0806 036 7136,,,,,,,,,,,,,
+smg-019,smg,Transsion Holding Co. Limited,"DYQUE: Inverter, Lithium Batteries BESS",2026 QA Test,,,Approved,,,0806 036 7136,,,,,,,,,,,,,
+smg-020,smg,Areli Power Ltd,LEVOLTECK Inverter,2026 QA Test,,,Approved,,,0803 884 7887,,,,,,,,,,,,,
+smg-021,smg,Victron Energy B.V,"VICTRON ENERGY(INVERTER,BATTERIES,PV PANELS,BMS)",2026 QA Test,,,Approved,,,0803 255 0074,info@komponents.ng,,,,,,,,,,,,
+smg-022,smg,Maidavale Synergy Ltd,Maidavale SMG,2026 QA Test,,,Approved,,,0803 346 2053,,,,,,,,,,,,,
+shs-001,shs,I. T. Plus Technology Ltd,I.T PLUS TECH SHS,2025/26 QA Test,2025-07-07,Pass,Approved,Meet Standard,Recommended for deployment in REA projects,0803 377 0189,,,,,,,,,,,,,
+shs-002,shs,Asteven International Company Limited,AS Solar Power System 200W,2025/26 QA Test,2025-07-18,Need Upgrade,Not approved,,Does not meet standard,,,,,,,,,,,,,,
+shs-003,shs,Vivo&Tech Ltd,Vivo&Tech Ltd SHS,2025/26 QA Test,2025-07-18,Pass,Approved,,Recommended for deployment in REA projects,0803 978 9446,,,,,,,,,,,,,
+shs-004,shs,Visionarytech Enterprise,Visionarytech Enterprise SHS,2025/26 QA Test,2025-07-23,Pass,Approved,Meet Standard,Recommended for deployment in REA projects,0803 766 8875,visionarytechenterprise@gmail.com,,,,,,,,,,,,
+shs-005,shs,Triax Technologies Limited,Triax SHS,2025/26 QA Test,2025-07-28,Pass,Approved,Meet Standard,Recommended for deployment in REA projects,,,,,,,,,,,,,,
+shs-006,shs,Essence Solar World Limited,Essence SHS,2025/26 QA Test,2025-07-29,Pass,Approved,,Recommended for deployment in REA projects,,,,,,,,,,,,,,
+shs-007,shs,YLG Gates Nigeria Ltd,Spark Three SHS,2025/26 QA Test,2025-07-29,Pass,Approved,Meet Standard,Recommended for deployment in REA projects,0906 202 9990,ylggates@gmail.com,,,,,,,,,,,,
+shs-008,shs,Wakatek Solar Limited,Wakatek SHS,2025/26 QA Test,2025-07-29,Pass,Approved,,Recommended for deployment in REA projects,,info@wakatek.com.cn,,,,,,,,,,,,
+shs-009,shs,Maxwell Technology,Maxwell,2025/26 QA Test,2025-07-29,Pass,Approved,Meet Standard,Recommended for deployment in REA projects,,,,,,,,,,,,,,
+shs-010,shs,Hydraxo Nig Ltd,HYDRAXO,2025/26 QA Test,2026-01-15,Pass,Approved,,Recommended for deployment in REA projects,0803 321 3577,hydraxoenergiesltd@outlook.com,,,,,,,,,,,,
+shs-011,shs,Areli Power Ltd,LEVOLTECK Solar Street Light,2025/26 QA Test,,Pass,Approved,,Recommended for deployment in REA projects,0803 884 7887,,,,,,,,,,,,,
+battery-001,battery,SUNWODA Energy Technology Co. Limited,SUNWODA Lithium ion Batteries,2026 QA Test,,,Approved,,,0803 255 0074,info@komponents.ng,,,,,,,,,,,,
+battery-002,battery,BYD Lithium Battry Co. Limited,BYD Lithium ion Batteries,2026 QA Test,,,Approved,,,0803 255 0074,info@komponents.ng,,,,,,,,,,,,
+meter-001,meter,COMCORE Technology Co. Nig. Ltd,COMCORE Smart Meter,2026 QA Test,,,Approved,,,0708 767 9212,zhouping@techen.cn,,,,,,,,,,,,
+pv-001,pv,Richland International PTE Ltd,RICHLAND SOLAR,2026 QA Test,,,Approved,,,0703 588 3575,,,,,,,,,,,,,
+pv-002,pv,LONGI,LONGI,2026 QA Test,,,Approved,,,,,,,,,,,,,,,,
+pv-003,pv,SUN SURE Int'l LTD,Hunnan RED SOLAR,2026 QA Test,,,Approved,,,0703 146 3457,,,,,,,,,,,,,
+streetlight-001,streetlight,Maidavale Synergy Ltd,Maidavale - AIO SSL,QA Test (On-load),2026-01-24,Passed,Approved,,,,,REA CHQ,60,22.4,3.3,74,"8,540",,,,,,
+streetlight-002,streetlight,Tonynas Global Concept Ltd,AIO Solar Street Light,QA Test (On-load),2026-01-24,Passed,Approved,,,,,REA CHQ,60,4.05,14.7,60,"6,370",,,,,,
+streetlight-003,streetlight,Synergy Tech Solar,Synergy,QA Test (On-load),2026-01-24,Passed,Approved,,,,,REA CHQ,60,22.3,2.66,59,"8,540",,,,,,
+streetlight-004,streetlight,Foresolar CN Nig Ltd,Smart AIO SSL,QA Test (On-load),2026-01-24,Passed,Approved,,,,,REA CHQ,60,21.01,2.799,59,"8,008",,,,,,
+streetlight-005,streetlight,DHL Universal Battery Ltd,Jolomi AIO SSL,QA Test (On-load),2024-09-12,Passed,Approved,,,,,REA CHQ,60,5.28,11.23,59,"7,016",,,,,,
+streetlight-006,streetlight,Somi Solar Limited,AIO Solar Street Light,QA Test (On-load),2024-09-15,Passed,Approved,,,,,REA CHQ,60,6.00,13.60,60,"9,190",,,,,,
+streetlight-007,streetlight,Bona Elect. Nig Ltd,Fon Energy AIO SSL,QA Test (On-load),2024-09-26,Passed,Approved,,,,,REA CHQ,60,23.10,2.50,58.5,"7,000",,,,,,
+streetlight-008,streetlight,Solusoft Limited,Solusoft AIO SSL,QA Test (On-load),2024-09-25,Passed,Approved,,,,,REA CHQ,60,5.28,15.10,57,"6,500",,,,,,
+streetlight-009,streetlight,Mega Ben & Eric Nig Ltd,AKT Light,QA Test (On-load),2024-10-03,Passed,Approved,,,,,REA CHQ,120,4.50,11.82,60,"8,590",,,,,,
+streetlight-010,streetlight,Ecosun Power Ltd,Ecosun,QA Test (On-load),2024-10-03,Passed,Approved,,,,,REA CHQ,60,23.80,2.45,60,"8,590",,,,,,
+streetlight-011,streetlight,Pomarb Resources,Triax AIO SSL,QA Test (On-load),2024-10-09,Passed,Approved,,,,,REA CHQ,60,19.30,3.00,60,"6,900",,,,,,
+streetlight-012,streetlight,Jolomi Engr. Services Ltd,Vivo&Tech Ltd AIO SSL,QA Test (On-load),2024-08-27,Passed,Approved,,,,,REA CHQ,60,27.48,2.30,63,"11,578",,,,,,
+streetlight-013,streetlight,Yohako Solar Farms Ltd,CIPI Solar,QA Test (On-load),2024-10-03,Passed,Approved,,,,,REA CHQ,60,22.50,2.50,56,"6,000",,,,,,
+streetlight-014,streetlight,Fon Energy Ltd,Ipower solar,QA Test (On-load),2024-10-03,Passed,Approved,,,,,REA CHQ,60,3.10,19.30,59.8,"8,100",,,,,,
+streetlight-015,streetlight,Solusoft Limited,AIO Solar Street Light,QA Test (On-load),2024-10-25,Passed,Approved,,,,,REA CHQ,60,2.81,21.34,60,"7,500",,,,,,
+streetlight-016,streetlight,A365 Engineering Services Limited,AIO Solar Street Light,QA Test (On-load),2024-10-24,Passed,Approved,,,,,REA CHQ,60,3.10,19.30,59.8,"7,100",,,,,,
+streetlight-017,streetlight,Lexiano Global International Limited,AIO Solar Street Light,QA Test (On-load),2024-10-28,Passed,Approved,,,,,REA CHQ,60,20.40,2.90,59.2,"7,100",,,,,,
+streetlight-018,streetlight,Triax Technologies Limited,AIO Solar Street Light,QA Test (On-load),2024-11-01,Passed,Approved,,,,,REA CHQ,60,3.10,19.30,59.8,"7,100",,,,,,
+streetlight-019,streetlight,Hydraxo Nig Ltd,HYDRAXO SSL,QA Test (On-load),2024-11-01,Passed,Approved,,,,hydraxoenergiesltd@outlook.com,REA CHQ,80,38.08,2.11,80.3,"9,500",,,,,,
+streetlight-020,streetlight,YOCHI Electronic,A.J.C Solar,QA Test (On-load),2024-11-01,Passed,Approved,,,,,REA CHQ,60,33.10,3.60,119.2,"9,900",,,,,,
+streetlight-021,streetlight,Solusoft Limited,Lexiano,QA Test (On-load),2026-10-01,Passed,Approved,,,,,REA CHQ,60,33.08,1.80,59.5,"7,900",,,,,,
+streetlight-022,streetlight,Solar World L'Afric Limited,Everlight,QA Test (On-load),2026-11-05,Passed,Approved,,,,,REA CHQ,60,2.53,17.00,58.4,"7,900",,,,,,
+streetlight-023,streetlight,Areli Power Ltd,LEVOLTECK Solar Street Light,QA Test (On-load),2024-11-03,Passed,Approved,,,0803 884 7887,,REA CHQ,60,27.83,2.10,58.4,"6,900",,,,,,
+transformer-001,transformer,Astor,300 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,300,33000,400,47362,4.25,308.19
+transformer-002,transformer,Astor,500 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,500,33000,400,57344,4.5,486.76
+transformer-003,transformer,Best Trafo,500 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,500,33000,400,67337,5.5,621.48
+transformer-004,transformer,Best Trafo,300 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,300,33000,400,62823,5.5,380
+transformer-005,transformer,Best Trafo,200 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,200,33000,400,56622,5.5,222.68
+transformer-006,transformer,Massive Power,200 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,200,33000,400,47343,4.25,190.91
+transformer-007,transformer,Meksan Abuja,500 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,500,33000,400,54777,4.26,502.76
+transformer-008,transformer,Meksan Abuja,500 kVA · 11/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,500,11000,400,54804,3.61,473.15
+transformer-009,transformer,Meksan Abuja,300 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,300,33000,400,56501,4.58,322.81
+transformer-010,transformer,Beta,2500 kVA · 33/11 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,2500,33000,11000,123299,6.5,3137.23
+transformer-011,transformer,Beta,500 kVA · 11/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,500,11000,400,129011,5.5,585.06
+transformer-012,transformer,Beta,300 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,300,33000,400,120084,5.5,419.14
+transformer-013,transformer,Meksan Lagos,500 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,500,33000,400,58517,4.57,524.69
+transformer-014,transformer,Meksan Lagos,500 kVA · 11/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,500,11000,400,52417,3.72,528.33
+transformer-015,transformer,Meksan Lagos,300 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,300,33000,400,54826,3.72,309.64
+transformer-016,transformer,Datsan,500 kVA · 11/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,500,11000,400,11096,5.25,559.39
+transformer-017,transformer,Traco,300 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,300,33000,400,1LTR00046358,5.25,316.68
+transformer-018,transformer,Skipper ETS,500 kVA · 11/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,500,11000,400,11027009,4.4,512.02
+transformer-019,transformer,Skipper ETS,500 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,500,33000,400,11023039,4.53,488.4
+transformer-020,transformer,TiMSAN,500 kVA · 11/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,500,11000,400,37220,3.96,508.72
+transformer-021,transformer,TiMSAN,300 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,300,33000,400,37281,4.4,326.61
+transformer-022,transformer,KSM Trafo,500 kVA · 11/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,500,11000,400,61322 Etc,4.08,507.71
+transformer-023,transformer,KSM Trafo,300 kVA · 33/0.4 kV,Factory Acceptance Test,,Passed,Approved,,,,,,,,,,,300,33000,400,61302 Etc,4.08,303.99
